@@ -14,6 +14,7 @@
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/SanjuRohilla/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+| [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/SanjuRohilla/LeetCode/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 ## Hash Table
 |  |
 | ------- |
@@ -34,11 +35,13 @@
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/SanjuRohilla/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+| [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/SanjuRohilla/LeetCode/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 ## Sorting
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/SanjuRohilla/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [2231-largest-number-after-digit-swaps-by-parity](https://github.com/SanjuRohilla/LeetCode/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
+| [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/SanjuRohilla/LeetCode/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
