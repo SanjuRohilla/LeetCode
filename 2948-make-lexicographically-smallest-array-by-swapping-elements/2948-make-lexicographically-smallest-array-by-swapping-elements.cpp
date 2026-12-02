@@ -36,8 +36,7 @@ public:
         
         for(int i = 1; i < n; i++) {
             if((long long)arr[i].first - arr[i-1].first <= limit) {
-                 Union(arr[i].second, arr[i-1].second, parent);
-                
+                  Union(arr[i].second, arr[i-1].second, parent);
             }
         }
 
