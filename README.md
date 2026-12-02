@@ -38,4 +38,9 @@
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/SanjuRohilla/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+| [2231-largest-number-after-digit-swaps-by-parity](https://github.com/SanjuRohilla/LeetCode/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2231-largest-number-after-digit-swaps-by-parity](https://github.com/SanjuRohilla/LeetCode/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
 <!---LeetCode Topics End-->
