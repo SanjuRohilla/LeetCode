@@ -23,6 +23,7 @@
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/SanjuRohilla/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+| [3884-first-matching-character-from-both-ends](https://github.com/SanjuRohilla/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -60,4 +61,8 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/SanjuRohilla/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/SanjuRohilla/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
