@@ -32,16 +32,19 @@
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/SanjuRohilla/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/SanjuRohilla/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1971-find-if-path-exists-in-graph](https://github.com/SanjuRohilla/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/SanjuRohilla/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/SanjuRohilla/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/SanjuRohilla/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1971-find-if-path-exists-in-graph](https://github.com/SanjuRohilla/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Union-Find
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/SanjuRohilla/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+| [1971-find-if-path-exists-in-graph](https://github.com/SanjuRohilla/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/SanjuRohilla/LeetCode/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 ## Sorting
 |  |
@@ -57,6 +60,7 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/SanjuRohilla/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1971-find-if-path-exists-in-graph](https://github.com/SanjuRohilla/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/SanjuRohilla/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 ## Topological Sort
 |  |
