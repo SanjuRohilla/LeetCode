@@ -90,4 +90,8 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/SanjuRohilla/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/SanjuRohilla/LeetCode/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
