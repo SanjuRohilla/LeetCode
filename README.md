@@ -16,6 +16,7 @@
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/SanjuRohilla/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [2097-valid-arrangement-of-pairs](https://github.com/SanjuRohilla/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/SanjuRohilla/LeetCode/tree/master/2256-minimum-average-difference) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/SanjuRohilla/LeetCode/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 ## Hash Table
 |  |
@@ -112,4 +113,8 @@
 | [1683-invalid-tweets](https://github.com/SanjuRohilla/LeetCode/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/SanjuRohilla/LeetCode/tree/master/1757-recyclable-and-low-fat-products) |
 | [1934-confirmation-rate](https://github.com/SanjuRohilla/LeetCode/tree/master/1934-confirmation-rate) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/SanjuRohilla/LeetCode/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
