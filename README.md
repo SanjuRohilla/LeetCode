@@ -6,6 +6,7 @@
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/SanjuRohilla/LeetCode/tree/master/3360-stone-removal-game) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SanjuRohilla/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Simulation
 |  |
 | ------- |
@@ -20,6 +21,7 @@
 | [2256-minimum-average-difference](https://github.com/SanjuRohilla/LeetCode/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/SanjuRohilla/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/SanjuRohilla/LeetCode/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SanjuRohilla/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -57,6 +59,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/SanjuRohilla/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [2231-largest-number-after-digit-swaps-by-parity](https://github.com/SanjuRohilla/LeetCode/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/SanjuRohilla/LeetCode/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SanjuRohilla/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -122,4 +125,8 @@
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/SanjuRohilla/LeetCode/tree/master/2256-minimum-average-difference) |
+## Greedy
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SanjuRohilla/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
