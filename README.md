@@ -17,6 +17,7 @@
 ## Array
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/SanjuRohilla/LeetCode/tree/master/0049-group-anagrams) |
 | [0628-maximum-product-of-three-numbers](https://github.com/SanjuRohilla/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1202-smallest-string-with-swaps](https://github.com/SanjuRohilla/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [2097-valid-arrangement-of-pairs](https://github.com/SanjuRohilla/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
@@ -27,11 +28,13 @@
 ## Hash Table
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/SanjuRohilla/LeetCode/tree/master/0049-group-anagrams) |
 | [1202-smallest-string-with-swaps](https://github.com/SanjuRohilla/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [2295-replace-elements-in-an-array](https://github.com/SanjuRohilla/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/SanjuRohilla/LeetCode/tree/master/0049-group-anagrams) |
 | [1202-smallest-string-with-swaps](https://github.com/SanjuRohilla/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SanjuRohilla/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SanjuRohilla/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -59,6 +62,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/SanjuRohilla/LeetCode/tree/master/0049-group-anagrams) |
 | [0628-maximum-product-of-three-numbers](https://github.com/SanjuRohilla/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1202-smallest-string-with-swaps](https://github.com/SanjuRohilla/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [2231-largest-number-after-digit-swaps-by-parity](https://github.com/SanjuRohilla/LeetCode/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
