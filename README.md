@@ -36,6 +36,7 @@
 | ------- |
 | [0049-group-anagrams](https://github.com/SanjuRohilla/LeetCode/tree/master/0049-group-anagrams) |
 | [1202-smallest-string-with-swaps](https://github.com/SanjuRohilla/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+| [1844-replace-all-digits-with-characters](https://github.com/SanjuRohilla/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SanjuRohilla/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SanjuRohilla/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/SanjuRohilla/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
