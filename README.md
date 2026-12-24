@@ -5,6 +5,7 @@
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/SanjuRohilla/LeetCode/tree/master/0319-bulb-switcher) |
 | [0628-maximum-product-of-three-numbers](https://github.com/SanjuRohilla/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [3360-stone-removal-game](https://github.com/SanjuRohilla/LeetCode/tree/master/3360-stone-removal-game) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SanjuRohilla/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -177,4 +178,8 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SanjuRohilla/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/SanjuRohilla/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
