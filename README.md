@@ -33,6 +33,7 @@
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/SanjuRohilla/LeetCode/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SanjuRohilla/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/SanjuRohilla/LeetCode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/SanjuRohilla/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -154,6 +155,7 @@
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/SanjuRohilla/LeetCode/tree/master/2256-minimum-average-difference) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/SanjuRohilla/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Greedy
 |  |
 | ------- |
