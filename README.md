@@ -187,4 +187,12 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/SanjuRohilla/LeetCode/tree/master/0319-bulb-switcher) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/SanjuRohilla/LeetCode/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/SanjuRohilla/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
